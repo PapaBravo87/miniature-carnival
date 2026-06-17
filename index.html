@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prabodh Bharose — Senior Backend Engineer & Tech Lead</title>
+    <meta name="description"
+        content="Tech Lead with 6+ years building AI platforms, procurement intelligence systems, cloud-native applications, and enterprise-scale backend architectures.">
+    <meta name="keywords"
+        content="Prabodh Bharose, Backend Engineer, Tech Lead, Node.js, Python, AI Systems, Cloud Architecture, Enterprise Platforms">
+    <meta name="author" content="Prabodh Bharose">
+    <meta property="og:title" content="Prabodh Bharose — Senior Backend Engineer & Tech Lead">
+    <meta property="og:description"
+        content="Building Enterprise Systems That Scale. Tech Lead specializing in Node.js, Python, AI Systems, and Cloud Architecture.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Prabodh Bharose — Senior Backend Engineer & Tech Lead">
+    <meta name="twitter:description" content="Building Enterprise Systems That Scale.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Cursor glow effect -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-inner">
+            <a href="#" class="nav-logo">PB<span class="nav-logo-dot">.</span></a>
+            <div class="nav-links" id="navLinks">
+                <a href="#expertise" class="nav-link">Expertise</a>
+                <a href="#impact" class="nav-link">Impact</a>
+                <a href="#architecture" class="nav-link">Architecture</a>
+                <a href="#arsenal" class="nav-link">Arsenal</a>
+                <a href="#philosophy" class="nav-link">Philosophy</a>
+                <!-- System Override Theme Toggle -->
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <span class="theme-toggle-prompt">&gt;_</span>
+                    <span class="theme-toggle-status" id="toggleStatus"></span>
+                </button>
+                <a href="#contact" class="nav-link magnetic-btn">Let's Talk</a>
+            </div>
+            <div class="nav-right-mobile">
+                <button class="theme-toggle theme-toggle-mobile" id="themeToggleMobile" aria-label="Toggle theme">
+                    <span class="theme-toggle-prompt">&gt;_</span>
+                </button>
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- System Override Terminal -->
+    <div class="sys-terminal" id="sysTerminal">
+        <div class="sys-terminal-header">
+            <div class="sys-terminal-dots">
+                <span></span><span></span><span></span>
+            </div>
+            <span class="sys-terminal-title">system_override.sh</span>
+        </div>
+        <div class="sys-terminal-body" id="sysTerminalBody">
+        </div>
+    </div>
+
+    <!-- Theme Transition Ripple -->
+    <div class="theme-ripple" id="themeRipple"></div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-inner">
+            <a href="#expertise" class="mobile-menu-link">Expertise</a>
+            <a href="#impact" class="mobile-menu-link">Impact</a>
+            <a href="#architecture" class="mobile-menu-link">Architecture</a>
+            <a href="#arsenal" class="mobile-menu-link">Arsenal</a>
+            <a href="#philosophy" class="mobile-menu-link">Philosophy</a>
+            <a href="#contact" class="mobile-menu-link">Contact</a>
+        </div>
+    </div>
+
+    <!-- Scene 1: Hero -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <canvas id="heroCanvas"></canvas>
+            <div class="hero-gradient"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge reveal-up">
+                <span class="hero-badge-dot"></span>
+                Available for opportunities
+            </div>
+            <h1 class="hero-headline reveal-up">
+                <span class="hero-line">Building Enterprise</span>
+                <span class="hero-line">Systems That <span class="text-gradient">Scale.</span></span>
+            </h1>
+            <p class="hero-sub reveal-up">
+                Tech Lead with 6+ years building AI platforms, procurement intelligence systems, cloud-native
+                applications, and enterprise-scale backend architectures.
+            </p>
+            <div class="hero-metrics reveal-up">
+                <div class="hero-metric">
+                    <span class="hero-metric-value" data-count="6">0</span><span class="hero-metric-plus">+</span>
+                    <span class="hero-metric-label">Years Experience</span>
+                </div>
+                <div class="hero-metric-divider"></div>
+                <div class="hero-metric">
+                    <span class="hero-metric-value" data-count="7">0</span><span class="hero-metric-plus">+</span>
+                    <span class="hero-metric-label">Enterprise Projects</span>
+                </div>
+                <div class="hero-metric-divider"></div>
+                <div class="hero-metric">
+                    <span class="hero-metric-value-text">Tech Lead</span>
+                    <span class="hero-metric-label">Experience</span>
+                </div>
+                <div class="hero-metric-divider"></div>
+                <div class="hero-metric">
+                    <span class="hero-metric-value-text">AI + LLM</span>
+                    <span class="hero-metric-label">Systems</span>
+                </div>
+            </div>
+            <div class="hero-cta reveal-up">
+                <a href="#impact" class="btn btn-primary magnetic-btn">
+                    <span>View My Work</span>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M4 10h12m0 0l-4-4m4 4l-4 4" stroke="currentColor" stroke-width="1.5"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </a>
+                <a href="#" class="btn btn-secondary magnetic-btn" id="resumeBtn">
+                    <span>Download Resume</span>
+                    <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                        <path d="M9 3v9m0 0l-3-3m3 3l3-3M3 15h12" stroke="currentColor" stroke-width="1.5"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <span class="hero-scroll-text">Scroll</span>
+            <div class="hero-scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Scene 2: Why Companies Hire Me -->
+    <section class="expertise" id="expertise">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label reveal-up">EXPERTISE</span>
+                <h2 class="section-title reveal-up">I Solve Expensive <span class="text-gradient">Problems.</span></h2>
+                <p class="section-subtitle reveal-up">Combining deep backend engineering with AI systems design and
+                    cloud architecture to build solutions that generate real business value.</p>
+            </div>
+            <div class="expertise-grid">
+                <div class="expertise-card glass-card reveal-up" data-tilt>
+                    <div class="expertise-card-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <rect x="6" y="8" width="36" height="32" rx="4" stroke="url(#g1)" stroke-width="2" />
+                            <path d="M14 20l4 4-4 4M22 28h8" stroke="url(#g1)" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <defs>
+                                <linearGradient id="g1" x1="6" y1="8" x2="42" y2="40">
+                                    <stop stop-color="#007AFF" />
+                                    <stop offset="1" stop-color="#00D4FF" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3 class="expertise-card-title">Backend Engineering</h3>
+                    <div class="expertise-card-tags">
+                        <span class="tag">Node.js</span>
+                        <span class="tag">FastAPI</span>
+                        <span class="tag">Microservices</span>
+                        <span class="tag">REST APIs</span>
+                        <span class="tag">Event-driven</span>
+                    </div>
+                    <p class="expertise-card-desc">Building high-performance, scalable backend systems that handle
+                        enterprise workloads with elegance and reliability.</p>
+                    <div class="expertise-card-glow"></div>
+                </div>
+
+                <div class="expertise-card glass-card reveal-up" data-tilt>
+                    <div class="expertise-card-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <circle cx="24" cy="24" r="18" stroke="url(#g2)" stroke-width="2" />
+                            <path d="M16 24c0-4.418 3.582-8 8-8m0 16c4.418 0 8-3.582 8-8" stroke="url(#g2)"
+                                stroke-width="2" stroke-linecap="round" />
+                            <circle cx="24" cy="24" r="3" fill="url(#g2)" />
+                            <defs>
+                                <linearGradient id="g2" x1="6" y1="6" x2="42" y2="42">
+                                    <stop stop-color="#6E56CF" />
+                                    <stop offset="1" stop-color="#007AFF" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3 class="expertise-card-title">AI & Data</h3>
+                    <div class="expertise-card-tags">
+                        <span class="tag">LLMs</span>
+                        <span class="tag">Semantic Search</span>
+                        <span class="tag">RAG</span>
+                        <span class="tag">Data Warehousing</span>
+                        <span class="tag">Analytics</span>
+                    </div>
+                    <p class="expertise-card-desc">Designing intelligent systems that leverage LLMs, semantic search,
+                        and data pipelines to transform raw information into business insights.</p>
+                    <div class="expertise-card-glow"></div>
+                </div>
+
+                <div class="expertise-card glass-card reveal-up" data-tilt>
+                    <div class="expertise-card-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <path
+                                d="M24 6v6M24 36v6M6 24h6M36 24h6M11.636 11.636l4.243 4.243M32.121 32.121l4.243 4.243M11.636 36.364l4.243-4.243M32.121 15.879l4.243-4.243"
+                                stroke="url(#g3)" stroke-width="2" stroke-linecap="round" />
+                            <circle cx="24" cy="24" r="8" stroke="url(#g3)" stroke-width="2" />
+                            <defs>
+                                <linearGradient id="g3" x1="6" y1="6" x2="42" y2="42">
+                                    <stop stop-color="#00D4FF" />
+                                    <stop offset="1" stop-color="#00C853" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3 class="expertise-card-title">Cloud & DevOps</h3>
+                    <div class="expertise-card-tags">
+                        <span class="tag">Azure</span>
+                        <span class="tag">Docker</span>
+                        <span class="tag">CI/CD</span>
+                        <span class="tag">Kubernetes</span>
+                        <span class="tag">Jenkins</span>
+                    </div>
+                    <p class="expertise-card-desc">Architecting cloud-native infrastructure on Azure with containerized
+                        deployments, automated pipelines, and infrastructure as code.</p>
+                    <div class="expertise-card-glow"></div>
+                </div>
+
+                <div class="expertise-card glass-card reveal-up" data-tilt>
+                    <div class="expertise-card-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <path d="M24 8l16 8v16l-16 8L8 32V16l16-8z" stroke="url(#g4)" stroke-width="2"
+                                stroke-linejoin="round" />
+                            <path d="M24 8v16m0 0l16-8m-16 8L8 16m16 16v8m0-8l16 8m-16-8L8 32" stroke="url(#g4)"
+                                stroke-width="1" opacity="0.5" />
+                            <defs>
+                                <linearGradient id="g4" x1="8" y1="8" x2="40" y2="40">
+                                    <stop stop-color="#007AFF" />
+                                    <stop offset="1" stop-color="#6E56CF" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3 class="expertise-card-title">Leadership</h3>
+                    <div class="expertise-card-tags">
+                        <span class="tag">Tech Lead</span>
+                        <span class="tag">Architecture Reviews</span>
+                        <span class="tag">Stakeholders</span>
+                        <span class="tag">Cross-functional</span>
+                        <span class="tag">Mentoring</span>
+                    </div>
+                    <p class="expertise-card-desc">Leading engineering teams through complex deliveries, conducting
+                        architecture reviews, and aligning technical decisions with business outcomes.</p>
+                    <div class="expertise-card-glow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scene 3: Enterprise Impact -->
+    <section class="impact" id="impact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label reveal-up">IMPACT</span>
+                <h2 class="section-title reveal-up">Built for Real <span class="text-gradient">Businesses.</span></h2>
+                <p class="section-subtitle reveal-up">Enterprise-grade systems solving real-world problems at scale.</p>
+            </div>
+
+            <!-- Case Study 1 -->
+            <div class="case-study reveal-up">
+                <div class="case-study-header">
+                    <span class="case-study-number">01</span>
+                    <h3 class="case-study-title">Global Trade Optimizer</h3>
+                </div>
+                <div class="case-study-content">
+                    <div class="case-study-info">
+                        <div class="case-study-block">
+                            <span class="case-study-label">Problem</span>
+                            <p>Procurement teams lacked supplier visibility across global markets, leading to suboptimal
+                                sourcing decisions and inflated costs.</p>
+                        </div>
+                        <div class="case-study-block">
+                            <span class="case-study-label">Solution</span>
+                            <p>Built a comprehensive platform using FastAPI, Node.js, React and Azure — enabling
+                                real-time supplier intelligence and data-driven sourcing optimization.</p>
+                        </div>
+                        <div class="case-study-block">
+                            <span class="case-study-label">Impact</span>
+                            <p>Enabled supplier intelligence and sourcing optimization across multiple geographies,
+                                transforming procurement workflows for enterprise clients.</p>
+                        </div>
+                        <div class="case-study-stack">
+                            <span class="stack-tag">FastAPI</span>
+                            <span class="stack-tag">Node.js</span>
+                            <span class="stack-tag">React</span>
+                            <span class="stack-tag">Azure</span>
+                            <span class="stack-tag">PostgreSQL</span>
+                        </div>
+                    </div>
+                    <div class="case-study-visual">
+                        <div class="case-study-diagram" id="diagram1">
+                            <div class="diagram-node diagram-node-1">
+                                <span class="diagram-dot"></span>Frontend
+                            </div>
+                            <div class="diagram-connector"></div>
+                            <div class="diagram-node diagram-node-2">
+                                <span class="diagram-dot"></span>API Gateway
+                            </div>
+                            <div class="diagram-connector"></div>
+                            <div class="diagram-node diagram-node-3">
+                                <span class="diagram-dot"></span>Analytics Engine
+                            </div>
+                            <div class="diagram-connector"></div>
+                            <div class="diagram-node diagram-node-4">
+                                <span class="diagram-dot"></span>Data Pipeline
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Case Study 2 -->
+            <div class="case-study reveal-up">
+                <div class="case-study-header">
+                    <span class="case-study-number">02</span>
+                    <h3 class="case-study-title">Right Sourcing Platform</h3>
+                </div>
+                <div class="case-study-content">
+                    <div class="case-study-info">
+                        <div class="case-study-block">
+                            <span class="case-study-label">Problem</span>
+                            <p>Companies lacked should-cost transparency, making it impossible to benchmark supplier
+                                pricing and identify savings opportunities.</p>
+                        </div>
+                        <div class="case-study-block">
+                            <span class="case-study-label">Solution</span>
+                            <p>Built an AI-driven cost intelligence platform with machine learning models analyzing
+                                thousands of cost drivers to generate accurate should-cost estimates.</p>
+                        </div>
+                        <div class="case-study-block">
+                            <span class="case-study-label">Impact</span>
+                            <p>Enabled procurement decision intelligence at scale, providing enterprises with
+                                data-backed negotiation leverage and strategic sourcing insights.</p>
+                        </div>
+                        <div class="case-study-stack">
+                            <span class="stack-tag">Python</span>
+                            <span class="stack-tag">Machine Learning</span>
+                            <span class="stack-tag">Node.js</span>
+                            <span class="stack-tag">Azure</span>
+                            <span class="stack-tag">AI/ML</span>
+                        </div>
+                    </div>
+                    <div class="case-study-visual">
+                        <div class="case-study-diagram" id="diagram2">
+                            <div class="diagram-node diagram-node-1">
+                                <span class="diagram-dot"></span>Data Ingestion
+                            </div>
+                            <div class="diagram-connector"></div>
+                            <div class="diagram-node diagram-node-2">
+                                <span class="diagram-dot"></span>ML Pipeline
+                            </div>
+                            <div class="diagram-connector"></div>
+                            <div class="diagram-node diagram-node-3">
+                                <span class="diagram-dot"></span>Cost Engine
+                            </div>
+                            <div class="diagram-connector"></div>
+                            <div class="diagram-node diagram-node-4">
+                                <span class="diagram-dot"></span>Intelligence API
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Case Study 3 -->
+            <div class="case-study reveal-up">
+                <div class="case-study-header">
+                    <span class="case-study-number">03</span>
+                    <h3 class="case-study-title">AI Data Dictionary Generator</h3>
+                </div>
+                <div class="case-study-content">
+                    <div class="case-study-info">
+                        <div class="case-study-block">
+                            <span class="case-study-label">Problem</span>
+                            <p>70+ database tables completely undocumented — creating knowledge silos, onboarding
+                                friction, and compliance risks.</p>
+                        </div>
+                        <div class="case-study-block">
+                            <span class="case-study-label">Solution</span>
+                            <p>Generated comprehensive metadata automatically using LLMs, parsing schema structures and
+                                inferring business context from column names and relationships.</p>
+                        </div>
+                        <div class="case-study-block">
+                            <span class="case-study-label">Impact</span>
+                            <p>Massively accelerated documentation workflows, reducing weeks of manual work to hours and
+                                establishing a living data catalog.</p>
+                        </div>
+                        <div class="case-study-stack">
+                            <span class="stack-tag">LLMs</span>
+                            <span class="stack-tag">Python</span>
+                            <span class="stack-tag">OpenAI API</span>
+                            <span class="stack-tag">SQL</span>
+                            <span class="stack-tag">Automation</span>
+                        </div>
+                    </div>
+                    <div class="case-study-visual">
+                        <div class="case-study-diagram" id="diagram3">
+                            <div class="diagram-node diagram-node-1">
+                                <span class="diagram-dot"></span>Schema Parser
+                            </div>
+                            <div class="diagram-connector"></div>
+                            <div class="diagram-node diagram-node-2">
+                                <span class="diagram-dot"></span>LLM Engine
+                            </div>
+                            <div class="diagram-connector"></div>
+                            <div class="diagram-node diagram-node-3">
+                                <span class="diagram-dot"></span>Metadata Store
+                            </div>
+                            <div class="diagram-connector"></div>
+                            <div class="diagram-node diagram-node-4">
+                                <span class="diagram-dot"></span>Data Catalog
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scene 4: Engineering Architecture -->
+    <section class="architecture" id="architecture">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label reveal-up">ARCHITECTURE</span>
+                <h2 class="section-title reveal-up">How I <span class="text-gradient">Think.</span></h2>
+                <p class="section-subtitle reveal-up">System design that balances performance, scalability, and
+                    maintainability.</p>
+            </div>
+            <div class="arch-diagram reveal-up">
+                <div class="arch-layer" data-layer="1">
+                    <div class="arch-layer-label">Client Layer</div>
+                    <div class="arch-nodes">
+                        <div class="arch-node glass-card">
+                            <div class="arch-node-icon">🌐</div>
+                            <span>Web App</span>
+                        </div>
+                        <div class="arch-node glass-card">
+                            <div class="arch-node-icon">📱</div>
+                            <span>Mobile</span>
+                        </div>
+                        <div class="arch-node glass-card">
+                            <div class="arch-node-icon">⚡</div>
+                            <span>SDK</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="arch-flow-line" data-flow="1">
+                    <div class="arch-flow-dot"></div>
+                </div>
+                <div class="arch-layer" data-layer="2">
+                    <div class="arch-layer-label">API Gateway</div>
+                    <div class="arch-nodes">
+                        <div class="arch-node arch-node-wide glass-card">
+                            <div class="arch-node-icon">🔐</div>
+                            <span>Authentication · Rate Limiting · Load Balancing</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="arch-flow-line" data-flow="2">
+                    <div class="arch-flow-dot"></div>
+                </div>
+                <div class="arch-layer" data-layer="3">
+                    <div class="arch-layer-label">Service Layer</div>
+                    <div class="arch-nodes">
+                        <div class="arch-node glass-card">
+                            <div class="arch-node-icon arch-node-icon-blue">⬡</div>
+                            <span>Node.js Services</span>
+                        </div>
+                        <div class="arch-node glass-card">
+                            <div class="arch-node-icon arch-node-icon-purple">🐍</div>
+                            <span>Python Services</span>
+                        </div>
+                        <div class="arch-node glass-card">
+                            <div class="arch-node-icon arch-node-icon-cyan">🤖</div>
+                            <span>AI Layer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="arch-flow-line" data-flow="3">
+                    <div class="arch-flow-dot"></div>
+                </div>
+                <div class="arch-layer" data-layer="4">
+                    <div class="arch-layer-label">Data Layer</div>
+                    <div class="arch-nodes">
+                        <div class="arch-node glass-card">
+                            <div class="arch-node-icon">🗄️</div>
+                            <span>PostgreSQL</span>
+                        </div>
+                        <div class="arch-node glass-card">
+                            <div class="arch-node-icon">📊</div>
+                            <span>Redis</span>
+                        </div>
+                        <div class="arch-node glass-card">
+                            <div class="arch-node-icon">🔍</div>
+                            <span>Elasticsearch</span>
+                        </div>
+                        <div class="arch-node glass-card">
+                            <div class="arch-node-icon">📨</div>
+                            <span>Queue</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="arch-flow-line" data-flow="4">
+                    <div class="arch-flow-dot"></div>
+                </div>
+                <div class="arch-layer" data-layer="5">
+                    <div class="arch-layer-label">Infrastructure</div>
+                    <div class="arch-nodes">
+                        <div class="arch-node arch-node-wide glass-card arch-node-azure">
+                            <div class="arch-node-icon">☁️</div>
+                            <span>Azure Cloud · Docker · Kubernetes · CI/CD</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scene 5: Technical Arsenal -->
+    <section class="arsenal" id="arsenal">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label reveal-up">TECHNICAL ARSENAL</span>
+                <h2 class="section-title reveal-up">Tools of the <span class="text-gradient">Trade.</span></h2>
+                <p class="section-subtitle reveal-up">A curated stack refined through years of enterprise engineering.
+                </p>
+            </div>
+            <div class="arsenal-categories">
+                <div class="arsenal-category reveal-up">
+                    <h3 class="arsenal-category-title">Backend</h3>
+                    <div class="arsenal-items">
+                        <div class="arsenal-item glass-card" data-tilt>
+                            <span class="arsenal-item-name">Node.js</span>
+                            <span class="arsenal-item-meta">Primary</span>
+                        </div>
+                        <div class="arsenal-item glass-card" data-tilt>
+                            <span class="arsenal-item-name">Python</span>
+                            <span class="arsenal-item-meta">AI/ML</span>
+                        </div>
+                        <div class="arsenal-item glass-card" data-tilt>
+                            <span class="arsenal-item-name">FastAPI</span>
+                            <span class="arsenal-item-meta">APIs</span>
+                        </div>
+                        <div class="arsenal-item glass-card" data-tilt>
+                            <span class="arsenal-item-name">Express.js</span>
+                            <span class="arsenal-item-meta">Framework</span>
+                        </div>
+                        <div class="arsenal-item glass-card" data-tilt>
+                            <span class="arsenal-item-name">NestJS</span>
+                            <span class="arsenal-item-meta">Enterprise</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="arsenal-category reveal-up">
+                    <h3 class="arsenal-category-title">Cloud</h3>
+                    <div class="arsenal-items">
+                        <div class="arsenal-item glass-card" data-tilt>
+                            <span class="arsenal-item-name">Azure</span>
+                            <span class="arsenal-item-meta">Primary</span>
+                        </div>
+                        <div class="arsenal-item glass-card" data-tilt>
+                            <span class="arsenal-item-name">Docker</span>
+                            <span class="arsenal-item-meta">Containers</span>
+                        </div>
+                        <div class="arsenal-item glass-card" data-tilt>
+                            <span class="arsenal-item-name">Kubernetes</span>
+                            <span class="arsenal-item-meta">Orchestration</span>
+                        </div>
+                        <div class="arsenal-item glass-card" data-tilt>
+                            <span class="arsenal-item-name">Azure DevOps</span>
+                            <span class="arsenal-item-meta">CI/CD</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="arsenal-category reveal-up">
+                    <h3 class="arsenal-category-title">AI & Data</h3>
+                    <div class="arsenal-items">
+                        <div class="arsenal-item glass-card" data-tilt>
+                            <span class="arsenal-item-name">OpenAI</span>
+                            <span class="arsenal-item-meta">LLMs</span>
+                        </div>
+                        <div class="arsenal-item glass-card" data-tilt>
+                            <span class="arsenal-item-name">LangChain</span>
+                            <span class="arsenal-item-meta">Orchestration</span>
+                        </div>
+                        <div class="arsenal-item glass-card" data-tilt>
+                            <span class="arsenal-item-name">RAG</span>
+                            <span class="arsenal-item-meta">Architecture</span>
+                        </div>
+                        <div class="arsenal-item glass-card" data-tilt>
+                            <span class="arsenal-item-name">Vector DBs</span>
+                            <span class="arsenal-item-meta">Semantic</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="arsenal-category reveal-up">
+                    <h3 class="arsenal-category-title">Databases</h3>
+                    <div class="arsenal-items">
+                        <div class="arsenal-item glass-card" data-tilt>
+                            <span class="arsenal-item-name">PostgreSQL</span>
+                            <span class="arsenal-item-meta">Primary</span>
+                        </div>
+                        <div class="arsenal-item glass-card" data-tilt>
+                            <span class="arsenal-item-name">MongoDB</span>
+                            <span class="arsenal-item-meta">Document</span>
+                        </div>
+                        <div class="arsenal-item glass-card" data-tilt>
+                            <span class="arsenal-item-name">Redis</span>
+                            <span class="arsenal-item-meta">Cache</span>
+                        </div>
+                        <div class="arsenal-item glass-card" data-tilt>
+                            <span class="arsenal-item-name">Elasticsearch</span>
+                            <span class="arsenal-item-meta">Search</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="arsenal-category reveal-up">
+                    <h3 class="arsenal-category-title">Frontend</h3>
+                    <div class="arsenal-items">
+                        <div class="arsenal-item glass-card" data-tilt>
+                            <span class="arsenal-item-name">React</span>
+                            <span class="arsenal-item-meta">Primary</span>
+                        </div>
+                        <div class="arsenal-item glass-card" data-tilt>
+                            <span class="arsenal-item-name">Next.js</span>
+                            <span class="arsenal-item-meta">Full-stack</span>
+                        </div>
+                        <div class="arsenal-item glass-card" data-tilt>
+                            <span class="arsenal-item-name">TypeScript</span>
+                            <span class="arsenal-item-meta">Language</span>
+                        </div>
+                        <div class="arsenal-item glass-card" data-tilt>
+                            <span class="arsenal-item-name">Tailwind</span>
+                            <span class="arsenal-item-meta">Styling</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="arsenal-category reveal-up">
+                    <h3 class="arsenal-category-title">Architecture</h3>
+                    <div class="arsenal-items">
+                        <div class="arsenal-item glass-card" data-tilt>
+                            <span class="arsenal-item-name">Microservices</span>
+                            <span class="arsenal-item-meta">Pattern</span>
+                        </div>
+                        <div class="arsenal-item glass-card" data-tilt>
+                            <span class="arsenal-item-name">Event-Driven</span>
+                            <span class="arsenal-item-meta">Pattern</span>
+                        </div>
+                        <div class="arsenal-item glass-card" data-tilt>
+                            <span class="arsenal-item-name">Domain-Driven</span>
+                            <span class="arsenal-item-meta">Design</span>
+                        </div>
+                        <div class="arsenal-item glass-card" data-tilt>
+                            <span class="arsenal-item-name">CQRS</span>
+                            <span class="arsenal-item-meta">Pattern</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scene 6: Engineering Philosophy -->
+    <section class="philosophy" id="philosophy">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label reveal-up">PHILOSOPHY</span>
+                <h2 class="section-title reveal-up">Good Software Is <span class="text-gradient">Invisible.</span></h2>
+            </div>
+            <div class="philosophy-grid">
+                <div class="philosophy-item reveal-up">
+                    <span class="philosophy-number">01</span>
+                    <h3 class="philosophy-title">Build for Scale</h3>
+                    <p class="philosophy-desc">Architecture that handles 10x growth without re-engineering.</p>
+                </div>
+                <div class="philosophy-item reveal-up">
+                    <span class="philosophy-number">02</span>
+                    <h3 class="philosophy-title">Build for Maintainability</h3>
+                    <p class="philosophy-desc">Code that your future team will thank you for writing.</p>
+                </div>
+                <div class="philosophy-item reveal-up">
+                    <span class="philosophy-number">03</span>
+                    <h3 class="philosophy-title">Automate Relentlessly</h3>
+                    <p class="philosophy-desc">If you do it twice, automate it. Humans should solve novel problems.</p>
+                </div>
+                <div class="philosophy-item reveal-up">
+                    <span class="philosophy-number">04</span>
+                    <h3 class="philosophy-title">Measure Everything</h3>
+                    <p class="philosophy-desc">Data-driven decisions. Observability is not optional.</p>
+                </div>
+                <div class="philosophy-item reveal-up">
+                    <span class="philosophy-number">05</span>
+                    <h3 class="philosophy-title">Think in Systems</h3>
+                    <p class="philosophy-desc">Every component exists within a larger ecosystem. Design accordingly.</p>
+                </div>
+                <div class="philosophy-item reveal-up">
+                    <span class="philosophy-number">06</span>
+                    <h3 class="philosophy-title">Create Leverage</h3>
+                    <p class="philosophy-desc">Build platforms, not features. Multiply output, don't add to it.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scene 7: Future -->
+    <section class="future" id="future">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label reveal-up">FUTURE</span>
+                <h2 class="section-title reveal-up">The Next <span class="text-gradient">Decade.</span></h2>
+                <p class="section-subtitle reveal-up">Where I'm heading and what I'm building toward.</p>
+            </div>
+            <div class="future-grid">
+                <div class="future-item glass-card reveal-up">
+                    <div class="future-icon">
+                        <svg viewBox="0 0 32 32" fill="none">
+                            <path d="M16 4l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6l2-6z" stroke="url(#fg1)" stroke-width="1.5"
+                                stroke-linejoin="round" />
+                            <defs>
+                                <linearGradient id="fg1" x1="4" y1="4" x2="28" y2="28">
+                                    <stop stop-color="#007AFF" />
+                                    <stop offset="1" stop-color="#00D4FF" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3>AI Systems</h3>
+                    <p>Building the next generation of intelligent systems that augment human decision-making.</p>
+                </div>
+                <div class="future-item glass-card reveal-up">
+                    <div class="future-icon">
+                        <svg viewBox="0 0 32 32" fill="none">
+                            <rect x="4" y="8" width="24" height="16" rx="2" stroke="url(#fg2)" stroke-width="1.5" />
+                            <path d="M10 14h12M10 18h8" stroke="url(#fg2)" stroke-width="1.5" stroke-linecap="round" />
+                            <defs>
+                                <linearGradient id="fg2" x1="4" y1="8" x2="28" y2="24">
+                                    <stop stop-color="#6E56CF" />
+                                    <stop offset="1" stop-color="#007AFF" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3>Platform Engineering</h3>
+                    <p>Creating developer platforms that multiply engineering output across organizations.</p>
+                </div>
+                <div class="future-item glass-card reveal-up">
+                    <div class="future-icon">
+                        <svg viewBox="0 0 32 32" fill="none">
+                            <circle cx="10" cy="16" r="3" stroke="url(#fg3)" stroke-width="1.5" />
+                            <circle cx="22" cy="10" r="3" stroke="url(#fg3)" stroke-width="1.5" />
+                            <circle cx="22" cy="22" r="3" stroke="url(#fg3)" stroke-width="1.5" />
+                            <path d="M13 15l6-4M13 17l6 4" stroke="url(#fg3)" stroke-width="1.5" />
+                            <defs>
+                                <linearGradient id="fg3" x1="7" y1="7" x2="25" y2="25">
+                                    <stop stop-color="#00D4FF" />
+                                    <stop offset="1" stop-color="#00C853" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3>Distributed Systems</h3>
+                    <p>Designing systems that operate reliably at planetary scale.</p>
+                </div>
+                <div class="future-item glass-card reveal-up">
+                    <div class="future-icon">
+                        <svg viewBox="0 0 32 32" fill="none">
+                            <path d="M16 4v24M8 8l16 16M24 8L8 24M4 16h24" stroke="url(#fg4)" stroke-width="1.5"
+                                stroke-linecap="round" />
+                            <defs>
+                                <linearGradient id="fg4" x1="4" y1="4" x2="28" y2="28">
+                                    <stop stop-color="#007AFF" />
+                                    <stop offset="1" stop-color="#6E56CF" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3>Enterprise Architecture</h3>
+                    <p>Shaping how organizations build and evolve their technology estates.</p>
+                </div>
+                <div class="future-item glass-card reveal-up">
+                    <div class="future-icon">
+                        <svg viewBox="0 0 32 32" fill="none">
+                            <path d="M8 24V14l8-8 8 8v10a2 2 0 01-2 2H10a2 2 0 01-2-2z" stroke="url(#fg5)"
+                                stroke-width="1.5" stroke-linejoin="round" />
+                            <path d="M13 26v-6h6v6" stroke="url(#fg5)" stroke-width="1.5" stroke-linejoin="round" />
+                            <defs>
+                                <linearGradient id="fg5" x1="8" y1="6" x2="24" y2="26">
+                                    <stop stop-color="#00D4FF" />
+                                    <stop offset="1" stop-color="#007AFF" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3>Startups</h3>
+                    <p>Applying enterprise-grade engineering thinking to high-growth startup challenges.</p>
+                </div>
+                <div class="future-item glass-card reveal-up">
+                    <div class="future-icon">
+                        <svg viewBox="0 0 32 32" fill="none">
+                            <path d="M16 6a4 4 0 100 8 4 4 0 000-8zM8 26c0-4.418 3.582-8 8-8s8 3.582 8 8"
+                                stroke="url(#fg6)" stroke-width="1.5" stroke-linecap="round" />
+                            <defs>
+                                <linearGradient id="fg6" x1="8" y1="6" x2="24" y2="26">
+                                    <stop stop-color="#6E56CF" />
+                                    <stop offset="1" stop-color="#00D4FF" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3>Technical Leadership</h3>
+                    <p>Growing into a leader who builds organizations, not just systems.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scene 8: Contact -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-content">
+                <span class="section-label reveal-up">CONTACT</span>
+                <h2 class="contact-headline reveal-up">Let's Build Something<br><span
+                        class="text-gradient">Extraordinary.</span></h2>
+                <p class="contact-sub reveal-up">Open to senior engineering roles, technical leadership positions, and
+                    high-impact opportunities.</p>
+                <div class="contact-links reveal-up">
+                    <a href="https://linkedin.com/in/prabodh-bharose" target="_blank" rel="noopener noreferrer"
+                        class="contact-btn magnetic-btn glass-card">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                            <path
+                                d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-7a6 6 0 016-6zM2 9h4v12H2zM4 6a2 2 0 100-4 2 2 0 000 4z"
+                                stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="https://github.com/PapaBravo87" target="_blank" rel="noopener noreferrer"
+                        class="contact-btn magnetic-btn glass-card">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                            <path
+                                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"
+                                stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="mailto:bharose.prabodh@gmail.com" class="contact-btn magnetic-btn glass-card">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                            <rect x="2" y="4" width="20" height="16" rx="2" stroke="currentColor" stroke-width="1.5" />
+                            <path d="M22 7l-10 7L2 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                        <span>Email</span>
+                    </a>
+                    <a href="#" class="contact-btn magnetic-btn glass-card" id="resumeDownload">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                            <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" stroke="currentColor"
+                                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M14 2v6h6M16 13H8M16 17H8M10 9H8" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        <span>Resume</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <span class="footer-text">© 2025 Prabodh Bharose. Engineered with precision.</span>
+                <span class="footer-text footer-location">Pune, India</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
